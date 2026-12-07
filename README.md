@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**mhdesmailkanaan/mhdesmailkanaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Esmail Kanaan 👋
 
-Here are some ideas to get you started:
+🎓 M.Sc. Computer Science Student at the University of Rostock, Germany.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 Problem Solver at Heart
+
+I enjoy helping people, troubleshooting computers, and turning problems into solutions.
+
+### 🛠️ Skills & Technologies
+
+- **Programming Languages:** Python, Java, C++, C, Haskell, Prolog
+- **Data Analysis & Processing:** NumPy, Pandas, HDF5, h5py, Data Preprocessing
+- **Databases & SQL:** PostgreSQL, MySQL, SQLite, Oracle
+- **Machine Learning & AI:** PyTorch, Computer Vision, Image Segmentation, Classification, Vision Transformers
+- **Software Development:** Object-Oriented Programming (OOP), Software Design, Application Development
+- **Development Tools:** Git, GitHub, Docker, Jupyter Notebook, VS Code
+- **Operating Systems:** Windows, Ubuntu (WSL), Basic System Configuration
+- **Web Development:** HTML, CSS
+- **Other IT Skills:** Microsoft 365, Software & Hardware Maintenance, Computer Troubleshooting
+
+### 🚀 What I'm Working On
+
+- Exploring new technologies and solving real-world problems.
+
+### 🚀 Featured Projects
+
